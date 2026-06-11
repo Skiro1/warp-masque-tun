@@ -1,0 +1,6 @@
+*.exe
+*.dll
+launcher.json
+config.json
+# sing-box-via-usque.example.json — included in repo as reference
+sing-box-via-usque.json
